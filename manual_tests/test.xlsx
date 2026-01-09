@@ -1,0 +1,2 @@
+Verify user endpoint is returning 200
+Verify that body returned contains proper member ids
